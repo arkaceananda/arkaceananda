@@ -1,0 +1,550 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="552" viewBox="0 0 900 552" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+  <style>svg{--bg:#ffffff;--fg:#1f2328;--mu:#59636e;--ln:#d8dee4;--ac:#bf8700;--t0:#ebedf0;--l0:#aeafb2;--r0:#848586;--t1:#9be9a8;--l1:#73ac7c;--r1:#57825e;--t2:#40c463;--l2:#2f9149;--r2:#246e37;--t3:#30a14e;--l3:#24773a;--r3:#1b5a2c;--t4:#216e39;--l4:#18512a;--r4:#123e20}@media (prefers-color-scheme:dark){svg{--bg:#0d1117;--fg:#e6edf3;--mu:#8b949e;--ln:#30363d;--ac:#d29922;--t0:#161b22;--l0:#101419;--r0:#0c0f13;--t1:#0e4429;--l1:#0a321e;--r1:#082617;--t2:#006d32;--l2:#005125;--r2:#003d1c;--t3:#26a641;--l3:#1c7b30;--r3:#155d24;--t4:#39d353;--l4:#2a9c3d;--r4:#20762e}}.t0{fill:var(--t0)}.l0{fill:var(--l0)}.r0{fill:var(--r0)}.gt0{stop-color:var(--t0)}.gb0{stop-color:var(--r0)}.e0{stroke:var(--r0)}.t1{fill:var(--t1)}.l1{fill:var(--l1)}.r1{fill:var(--r1)}.gt1{stop-color:var(--t1)}.gb1{stop-color:var(--r1)}.e1{stroke:var(--r1)}.t2{fill:var(--t2)}.l2{fill:var(--l2)}.r2{fill:var(--r2)}.gt2{stop-color:var(--t2)}.gb2{stop-color:var(--r2)}.e2{stroke:var(--r2)}.t3{fill:var(--t3)}.l3{fill:var(--l3)}.r3{fill:var(--r3)}.gt3{stop-color:var(--t3)}.gb3{stop-color:var(--r3)}.e3{stroke:var(--r3)}.t4{fill:var(--t4)}.l4{fill:var(--l4)}.r4{fill:var(--r4)}.gt4{stop-color:var(--t4)}.gb4{stop-color:var(--r4)}.e4{stroke:var(--r4)}.bg{fill:var(--bg)}.fg{fill:var(--fg)}.mu{fill:var(--mu)}.ln{stroke:var(--ln)}.ac{stroke:var(--ac)}</style>
+  <rect class="bg" width="900" height="552"/>
+  <g class="fg">
+    <text x="190" y="58" font-size="28" font-weight="600" text-anchor="middle">325</text>
+    <text x="190" y="78" font-size="10" text-anchor="middle" class="mu">Total Contributions</text>
+    <circle cx="450" cy="46" r="26" fill="none" stroke-width="4" class="ln"/>
+    <circle cx="450" cy="46" r="26" fill="none" stroke-width="4" stroke-linecap="round" class="ac" stroke-dasharray="108.9 163.4" transform="rotate(-90 450 46)"/>
+    <text x="450" y="52" font-size="20" font-weight="600" text-anchor="middle">8</text>
+    <text x="450" y="86" font-size="10" text-anchor="middle" class="mu">Current Streak</text>
+    <text x="710" y="58" font-size="28" font-weight="600" text-anchor="middle">12</text>
+    <text x="710" y="78" font-size="10" text-anchor="middle" class="mu">Longest Streak</text>
+    <line x1="330" y1="20" x2="330" y2="96" stroke-width="1" class="ln"/>
+    <line x1="570" y1="20" x2="570" y2="96" stroke-width="1" class="ln"/>
+    <text x="876" y="112" font-size="9" text-anchor="end" class="mu">Dec 6, 2025 – Dec 5, 2026</text>
+  </g>
+  <g transform="translate(174.00,126.00)">
+    <polygon class="t0" points="0,-6 12,0 0,6 -12,0"></polygon>
+    <polygon class="t0" points="-12,0 0,6 -12,12 -24,6"></polygon>
+    <polygon class="t0" points="12,0 24,6 12,12 0,6"><title>Dec 7, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-24,6 -12,12 -24,18 -36,12"></polygon>
+    <polygon class="t0" points="0,6 12,12 0,18 -12,12"><title>Dec 8, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,6 36,12 24,18 12,12"><title>Dec 14, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-36,12 -24,18 -36,24 -48,18"></polygon>
+    <polygon class="t0" points="-12,12 0,18 -12,24 -24,18"><title>Dec 9, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="12,12 24,18 12,24 0,18"><title>Dec 15, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="36,12 48,18 36,24 24,18"><title>Dec 21, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-48,18 -36,24 -48,30 -60,24"></polygon>
+    <polygon class="t0" points="-24,18 -12,24 -24,30 -36,24"><title>Dec 10, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="0,18 12,24 0,30 -12,24"><title>Dec 16, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,18 36,24 24,30 12,24"><title>Dec 22, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="48,18 60,24 48,30 36,24"><title>Dec 28, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-60,24 -48,30 -60,36 -72,30"></polygon>
+    <polygon class="t0" points="-36,24 -24,30 -36,36 -48,30"><title>Dec 11, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-12,24 0,30 -12,36 -24,30"><title>Dec 17, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="12,24 24,30 12,36 0,30"><title>Dec 23, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="36,24 48,30 36,36 24,30"><title>Dec 29, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="60,24 72,30 60,36 48,30"><title>Jan 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-72,30 -60,36 -72,42 -84,36"><title>Dec 6, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-48,30 -36,36 -48,42 -60,36"><title>Dec 12, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-24,30 -12,36 -24,42 -36,36"><title>Dec 18, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="0,30 12,36 0,42 -12,36"><title>Dec 24, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,30 36,36 24,42 12,36"><title>Dec 30, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="48,30 60,36 48,42 36,36"><title>Jan 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="72,30 84,36 72,42 60,36"><title>Jan 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-60,36 -48,42 -60,48 -72,42"><title>Dec 13, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-36,36 -24,42 -36,48 -48,42"><title>Dec 19, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-12,36 0,42 -12,48 -24,42"><title>Dec 25, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="12,36 24,42 12,48 0,42"><title>Dec 31, 2025 — 0 contributions</title></polygon>
+    <polygon class="l4" points="24,28.403448788540622 36,34.40344878854062 36,48 24,42"/>
+    <polygon class="r4" points="48,28.403448788540622 36,34.40344878854062 36,48 48,42"/>
+    <polygon class="t4" points="36,22.403448788540622 48,28.403448788540622 36,34.40344878854062 24,28.403448788540622"><title>Jan 6, 2026 — 8 contributions</title></polygon>
+    <polygon class="t0" points="60,36 72,42 60,48 48,42"><title>Jan 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="72,34.20172439427031 84,40.20172439427031 84,48 72,42"/>
+    <polygon class="r1" points="96,34.20172439427031 84,40.20172439427031 84,48 96,42"/>
+    <polygon class="t1" points="84,28.201724394270308 96,34.20172439427031 84,40.20172439427031 72,34.20172439427031"><title>Jan 18, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="-48,42 -36,48 -48,54 -60,48"><title>Dec 20, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-24,42 -12,48 -24,54 -36,48"><title>Dec 26, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="0,42 12,48 0,54 -12,48"><title>Jan 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,42 36,48 24,54 12,48"><title>Jan 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="36,35.95709205458897 48,41.95709205458897 48,54 36,48"/>
+    <polygon class="r4" points="60,35.95709205458897 48,41.95709205458897 48,54 60,48"/>
+    <polygon class="t4" points="48,29.95709205458897 60,35.95709205458897 48,41.95709205458897 36,35.95709205458897"><title>Jan 13, 2026 — 6 contributions</title></polygon>
+    <polygon class="t0" points="72,42 84,48 72,54 60,48"><title>Jan 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="84,38.898591688967606 96,44.898591688967606 96,54 84,48"/>
+    <polygon class="r2" points="108,38.898591688967606 96,44.898591688967606 96,54 108,48"/>
+    <polygon class="t2" points="96,32.898591688967606 108,38.898591688967606 96,44.898591688967606 84,38.898591688967606"><title>Jan 25, 2026 — 3 contributions</title></polygon>
+    <polygon class="t0" points="-36,48 -24,54 -36,60 -48,54"><title>Dec 27, 2025 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-12,48 0,54 -12,60 -24,54"><title>Jan 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="12,48 24,54 12,60 0,54"><title>Jan 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="36,48 48,54 36,60 24,54"><title>Jan 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="48,46.20172439427031 60,52.20172439427031 60,60 48,54"/>
+    <polygon class="r1" points="72,46.20172439427031 60,52.20172439427031 60,60 72,54"/>
+    <polygon class="t1" points="60,40.20172439427031 72,46.20172439427031 60,52.20172439427031 48,46.20172439427031"><title>Jan 20, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="84,48 96,54 84,60 72,54"><title>Jan 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="108,48 120,54 108,60 96,54"><title>Feb 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-24,54 -12,60 -24,66 -36,60"><title>Jan 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="0,54 12,60 0,66 -12,60"><title>Jan 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,54 36,60 24,66 12,60"><title>Jan 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="48,54 60,60 48,66 36,60"><title>Jan 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="60,52.20172439427031 72,58.20172439427031 72,66 60,60"/>
+    <polygon class="r1" points="84,52.20172439427031 72,58.20172439427031 72,66 84,60"/>
+    <polygon class="t1" points="72,46.20172439427031 84,52.20172439427031 72,58.20172439427031 60,52.20172439427031"><title>Jan 27, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="96,54 108,60 96,66 84,60"><title>Feb 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="120,54 132,60 120,66 108,60"><title>Feb 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="-12,60 0,66 -12,72 -24,66"><title>Jan 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="12,60 24,66 12,72 0,66"><title>Jan 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="24,59.9 36,65.9 36,72 24,66"/>
+    <polygon class="r1" points="48,59.9 36,65.9 36,72 48,66"/>
+    <polygon class="t1" points="36,53.9 48,59.9 36,65.9 24,59.9"><title>Jan 22, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="60,60 72,66 60,72 48,66"><title>Jan 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="84,60 96,66 84,72 72,66"><title>Feb 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="96,59.9 108,65.9 108,72 96,66"/>
+    <polygon class="r1" points="120,59.9 108,65.9 108,72 120,66"/>
+    <polygon class="t1" points="108,53.9 120,59.9 108,65.9 96,59.9"><title>Feb 9, 2026 — 1 contribution</title></polygon>
+    <polygon class="l4" points="120,53.15241962463518 132,59.15241962463518 132,72 120,66"/>
+    <polygon class="r4" points="144,53.15241962463518 132,59.15241962463518 132,72 144,66"/>
+    <polygon class="t4" points="132,47.15241962463518 144,53.15241962463518 132,59.15241962463518 120,53.15241962463518"><title>Feb 15, 2026 — 7 contributions</title></polygon>
+    <polygon class="t0" points="0,66 12,72 0,78 -12,72"><title>Jan 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,66 36,72 24,78 12,72"><title>Jan 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="48,66 60,72 48,78 36,72"><title>Jan 29, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="72,66 84,72 72,78 60,72"><title>Feb 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="96,66 108,72 96,78 84,72"><title>Feb 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="120,66 132,72 120,78 108,72"><title>Feb 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="144,66 156,72 144,78 132,72"><title>Feb 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="0,70.20172439427031 12,76.20172439427031 12,84 0,78"/>
+    <polygon class="r1" points="24,70.20172439427031 12,76.20172439427031 12,84 24,78"/>
+    <polygon class="t1" points="12,64.20172439427031 24,70.20172439427031 12,76.20172439427031 0,70.20172439427031"><title>Jan 24, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="36,72 48,78 36,84 24,78"><title>Jan 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="60,72 72,78 60,84 48,78"><title>Feb 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="84,72 96,78 84,84 72,78"><title>Feb 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="108,72 120,78 108,84 96,78"><title>Feb 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="132,72 144,78 132,84 120,78"><title>Feb 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="156,72 168,78 156,84 144,78"><title>Mar 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="24,78 36,84 24,90 12,84"><title>Jan 31, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="48,78 60,84 48,90 36,84"><title>Feb 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="72,78 84,84 72,90 60,84"><title>Feb 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="96,78 108,84 96,90 84,84"><title>Feb 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="120,78 132,84 120,90 108,84"><title>Feb 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="144,78 156,84 144,90 132,84"><title>Mar 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="168,78 180,84 168,90 156,84"><title>Mar 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="36,84 48,90 36,96 24,90"><title>Feb 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="60,84 72,90 60,96 48,90"><title>Feb 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="84,84 96,90 84,96 72,90"><title>Feb 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="108,84 120,90 108,96 96,90"><title>Feb 25, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="132,84 144,90 132,96 120,90"><title>Mar 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="156,84 168,90 156,96 144,90"><title>Mar 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="180,84 192,90 180,96 168,90"><title>Mar 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="48,90 60,96 48,102 36,96"><title>Feb 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="72,90 84,96 72,102 60,96"><title>Feb 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="96,90 108,96 96,102 84,96"><title>Feb 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="120,90 132,96 120,102 108,96"><title>Mar 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="144,90 156,96 144,102 132,96"><title>Mar 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="168,90 180,96 168,102 156,96"><title>Mar 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="192,90 204,96 192,102 180,96"><title>Mar 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="60,96 72,102 60,108 48,102"><title>Feb 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="84,96 96,102 84,108 72,102"><title>Feb 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="108,96 120,102 108,108 96,102"><title>Mar 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="132,96 144,102 132,108 120,102"><title>Mar 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="156,96 168,102 156,108 144,102"><title>Mar 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="180,96 192,102 180,108 168,102"><title>Mar 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="204,96 216,102 204,108 192,102"><title>Mar 29, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="72,102 84,108 72,114 60,108"><title>Feb 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="96,102 108,108 96,114 84,108"><title>Mar 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="120,102 132,108 120,114 108,108"><title>Mar 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="144,102 156,108 144,114 132,108"><title>Mar 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="168,102 180,108 168,114 156,108"><title>Mar 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="192,102 204,108 192,114 180,108"><title>Mar 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="216,102 228,108 216,114 204,108"><title>Apr 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="84,108 96,114 84,120 72,114"><title>Mar 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="108,108 120,114 108,120 96,114"><title>Mar 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="132,108 144,114 132,120 120,114"><title>Mar 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="156,108 168,114 156,120 144,114"><title>Mar 25, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="180,108 192,114 180,120 168,114"><title>Mar 31, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="204,108 216,114 204,120 192,114"><title>Apr 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="228,108 240,114 228,120 216,114"><title>Apr 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="96,114 108,120 96,126 84,120"><title>Mar 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="120,114 132,120 120,126 108,120"><title>Mar 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="144,114 156,120 144,126 132,120"><title>Mar 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="168,114 180,120 168,126 156,120"><title>Apr 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="192,114 204,120 192,126 180,120"><title>Apr 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="216,114 228,120 216,126 204,120"><title>Apr 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="240,114 252,120 240,126 228,120"><title>Apr 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="108,120 120,126 108,132 96,126"><title>Mar 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="132,120 144,126 132,132 120,126"><title>Mar 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="156,120 168,126 156,132 144,126"><title>Apr 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="180,120 192,126 180,132 168,126"><title>Apr 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="204,120 216,126 204,132 192,126"><title>Apr 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="228,120 240,126 228,132 216,126"><title>Apr 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="240,114.83212129225086 252,120.83212129225086 252,132 240,126"/>
+    <polygon class="r3" points="264,114.83212129225086 252,120.83212129225086 252,132 264,126"/>
+    <polygon class="t3" points="252,108.83212129225086 264,114.83212129225086 252,120.83212129225086 240,114.83212129225086"><title>Apr 26, 2026 — 5 contributions</title></polygon>
+    <polygon class="t0" points="120,126 132,132 120,138 108,132"><title>Mar 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="144,126 156,132 144,138 132,132"><title>Apr 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="168,126 180,132 168,138 156,132"><title>Apr 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="192,126 204,132 192,138 180,132"><title>Apr 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="216,126 228,132 216,138 204,132"><title>Apr 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="228,125.9 240,131.9 240,138 228,132"/>
+    <polygon class="r1" points="252,125.9 240,131.9 240,138 252,132"/>
+    <polygon class="t1" points="240,119.9 252,125.9 240,131.9 228,125.9"><title>Apr 27, 2026 — 1 contribution</title></polygon>
+    <polygon class="l3" points="252,121.8 264,127.8 264,138 252,132"/>
+    <polygon class="r3" points="276,121.8 264,127.8 264,138 276,132"/>
+    <polygon class="t3" points="264,115.8 276,121.8 264,127.8 252,121.8"><title>May 3, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="132,132 144,138 132,144 120,138"><title>Apr 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="156,132 168,138 156,144 144,138"><title>Apr 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="180,132 192,138 180,144 168,138"><title>Apr 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="204,132 216,138 204,144 192,138"><title>Apr 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="216,130.20172439427031 228,136.20172439427031 228,144 216,138"/>
+    <polygon class="r1" points="240,130.20172439427031 228,136.20172439427031 228,144 240,138"/>
+    <polygon class="t1" points="228,124.20172439427031 240,130.20172439427031 228,136.20172439427031 216,130.20172439427031"><title>Apr 28, 2026 — 2 contributions</title></polygon>
+    <polygon class="l2" points="240,128.8985916889676 252,134.8985916889676 252,144 240,138"/>
+    <polygon class="r2" points="264,128.8985916889676 252,134.8985916889676 252,144 264,138"/>
+    <polygon class="t2" points="252,122.8985916889676 264,128.8985916889676 252,134.8985916889676 240,128.8985916889676"><title>May 4, 2026 — 3 contributions</title></polygon>
+    <polygon class="l1" points="264,130.20172439427031 276,136.20172439427031 276,144 264,138"/>
+    <polygon class="r1" points="288,130.20172439427031 276,136.20172439427031 276,144 288,138"/>
+    <polygon class="t1" points="276,124.20172439427031 288,130.20172439427031 276,136.20172439427031 264,130.20172439427031"><title>May 10, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="144,138 156,144 144,150 132,144"><title>Apr 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="168,138 180,144 168,150 156,144"><title>Apr 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="192,138 204,144 192,150 180,144"><title>Apr 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="204,132.83212129225086 216,138.83212129225086 216,150 204,144"/>
+    <polygon class="r3" points="228,132.83212129225086 216,138.83212129225086 216,150 228,144"/>
+    <polygon class="t3" points="216,126.83212129225086 228,132.83212129225086 216,138.83212129225086 204,132.83212129225086"><title>Apr 29, 2026 — 5 contributions</title></polygon>
+    <polygon class="l4" points="228,131.95709205458897 240,137.95709205458897 240,150 228,144"/>
+    <polygon class="r4" points="252,131.95709205458897 240,137.95709205458897 240,150 252,144"/>
+    <polygon class="t4" points="240,125.95709205458897 252,131.95709205458897 240,137.95709205458897 228,131.95709205458897"><title>May 5, 2026 — 6 contributions</title></polygon>
+    <polygon class="l3" points="252,133.8 264,139.8 264,150 252,144"/>
+    <polygon class="r3" points="276,133.8 264,139.8 264,150 276,144"/>
+    <polygon class="t3" points="264,127.80000000000001 276,133.8 264,139.8 252,133.8"><title>May 11, 2026 — 4 contributions</title></polygon>
+    <polygon class="l1" points="276,137.9 288,143.9 288,150 276,144"/>
+    <polygon class="r1" points="300,137.9 288,143.9 288,150 300,144"/>
+    <polygon class="t1" points="288,131.9 300,137.9 288,143.9 276,137.9"><title>May 17, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="156,144 168,150 156,156 144,150"><title>Apr 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="168,137.15241962463517 180,143.15241962463517 180,156 168,150"/>
+    <polygon class="r4" points="192,137.15241962463517 180,143.15241962463517 180,156 192,150"/>
+    <polygon class="t4" points="180,131.15241962463517 192,137.15241962463517 180,143.15241962463517 168,137.15241962463517"><title>Apr 24, 2026 — 7 contributions</title></polygon>
+    <polygon class="t0" points="204,144 216,150 204,156 192,150"><title>Apr 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="216,140.8985916889676 228,146.8985916889676 228,156 216,150"/>
+    <polygon class="r2" points="240,140.8985916889676 228,146.8985916889676 228,156 240,150"/>
+    <polygon class="t2" points="228,134.8985916889676 240,140.8985916889676 228,146.8985916889676 216,140.8985916889676"><title>May 6, 2026 — 3 contributions</title></polygon>
+    <polygon class="l3" points="240,139.8 252,145.8 252,156 240,150"/>
+    <polygon class="r3" points="264,139.8 252,145.8 252,156 264,150"/>
+    <polygon class="t3" points="252,133.8 264,139.8 252,145.8 240,139.8"><title>May 12, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="276,144 288,150 276,156 264,150"><title>May 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="300,144 312,150 300,156 288,150"><title>May 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="156,141.7 168,147.7 168,162 156,156"/>
+    <polygon class="r4" points="180,141.7 168,147.7 168,162 180,156"/>
+    <polygon class="t4" points="168,135.7 180,141.7 168,147.7 156,141.7"><title>Apr 25, 2026 — 9 contributions</title></polygon>
+    <polygon class="l1" points="180,148.20172439427031 192,154.20172439427031 192,162 180,156"/>
+    <polygon class="r1" points="204,148.20172439427031 192,154.20172439427031 192,162 204,156"/>
+    <polygon class="t1" points="192,142.20172439427031 204,148.20172439427031 192,154.20172439427031 180,148.20172439427031"><title>May 1, 2026 — 2 contributions</title></polygon>
+    <polygon class="l3" points="204,145.8 216,151.8 216,162 204,156"/>
+    <polygon class="r3" points="228,145.8 216,151.8 216,162 228,156"/>
+    <polygon class="t3" points="216,139.8 228,145.8 216,151.8 204,145.8"><title>May 7, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="240,150 252,156 240,162 228,156"><title>May 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="264,150 276,156 264,162 252,156"><title>May 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="276,143.95709205458897 288,149.95709205458897 288,162 276,156"/>
+    <polygon class="r4" points="300,143.95709205458897 288,149.95709205458897 288,162 300,156"/>
+    <polygon class="t4" points="288,137.95709205458897 300,143.95709205458897 288,149.95709205458897 276,143.95709205458897"><title>May 25, 2026 — 6 contributions</title></polygon>
+    <polygon class="t0" points="312,150 324,156 312,162 300,156"><title>May 31, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="168,147.7 180,153.7 180,168 168,162"/>
+    <polygon class="r4" points="192,147.7 180,153.7 180,168 192,162"/>
+    <polygon class="t4" points="180,141.7 192,147.7 180,153.7 168,147.7"><title>May 2, 2026 — 9 contributions</title></polygon>
+    <polygon class="l1" points="192,155.9 204,161.9 204,168 192,162"/>
+    <polygon class="r1" points="216,155.9 204,161.9 204,168 216,162"/>
+    <polygon class="t1" points="204,149.9 216,155.9 204,161.9 192,155.9"><title>May 8, 2026 — 1 contribution</title></polygon>
+    <polygon class="l1" points="216,155.9 228,161.9 228,168 216,162"/>
+    <polygon class="r1" points="240,155.9 228,161.9 228,168 240,162"/>
+    <polygon class="t1" points="228,149.9 240,155.9 228,161.9 216,155.9"><title>May 14, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="252,156 264,162 252,168 240,162"><title>May 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="264,155.9 276,161.9 276,168 264,162"/>
+    <polygon class="r1" points="288,155.9 276,161.9 276,168 288,162"/>
+    <polygon class="t1" points="276,149.9 288,155.9 276,161.9 264,155.9"><title>May 26, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="300,156 312,162 300,168 288,162"><title>Jun 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,156 336,162 324,168 312,162"><title>Jun 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="180,160.20172439427031 192,166.20172439427031 192,174 180,168"/>
+    <polygon class="r1" points="204,160.20172439427031 192,166.20172439427031 192,174 204,168"/>
+    <polygon class="t1" points="192,154.20172439427031 204,160.20172439427031 192,166.20172439427031 180,160.20172439427031"><title>May 9, 2026 — 2 contributions</title></polygon>
+    <polygon class="l1" points="204,160.20172439427031 216,166.20172439427031 216,174 204,168"/>
+    <polygon class="r1" points="228,160.20172439427031 216,166.20172439427031 216,174 228,168"/>
+    <polygon class="t1" points="216,154.20172439427031 228,160.20172439427031 216,166.20172439427031 204,160.20172439427031"><title>May 15, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="240,162 252,168 240,174 228,168"><title>May 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="264,162 276,168 264,174 252,168"><title>May 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="288,162 300,168 288,174 276,168"><title>Jun 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="312,162 324,168 312,174 300,168"><title>Jun 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="336,162 348,168 336,174 324,168"><title>Jun 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="204,168 216,174 204,180 192,174"><title>May 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="216,167.9 228,173.9 228,180 216,174"/>
+    <polygon class="r1" points="240,167.9 228,173.9 228,180 240,174"/>
+    <polygon class="t1" points="228,161.9 240,167.9 228,173.9 216,167.9"><title>May 22, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="252,168 264,174 252,180 240,174"><title>May 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="276,168 288,174 276,180 264,174"><title>Jun 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="300,168 312,174 300,180 288,174"><title>Jun 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,168 336,174 324,180 312,174"><title>Jun 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="348,168 360,174 348,180 336,174"><title>Jun 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="204,167.15241962463517 216,173.15241962463517 216,186 204,180"/>
+    <polygon class="r4" points="228,167.15241962463517 216,173.15241962463517 216,186 228,180"/>
+    <polygon class="t4" points="216,161.15241962463517 228,167.15241962463517 216,173.15241962463517 204,167.15241962463517"><title>May 23, 2026 — 7 contributions</title></polygon>
+    <polygon class="t0" points="240,174 252,180 240,186 228,180"><title>May 29, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="264,174 276,180 264,186 252,180"><title>Jun 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="288,174 300,180 288,186 276,180"><title>Jun 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="312,174 324,180 312,186 300,180"><title>Jun 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="336,174 348,180 336,186 324,180"><title>Jun 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="360,174 372,180 360,186 348,180"><title>Jun 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="228,180 240,186 228,192 216,186"><title>May 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="252,180 264,186 252,192 240,186"><title>Jun 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="276,180 288,186 276,192 264,186"><title>Jun 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="300,180 312,186 300,192 288,186"><title>Jun 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,180 336,186 324,192 312,186"><title>Jun 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="348,180 360,186 348,192 336,186"><title>Jun 29, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="372,180 384,186 372,192 360,186"><title>Jul 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="240,186 252,192 240,198 228,192"><title>Jun 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="264,186 276,192 264,198 252,192"><title>Jun 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="288,186 300,192 288,198 276,192"><title>Jun 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="312,186 324,192 312,198 300,192"><title>Jun 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="336,186 348,192 336,198 324,192"><title>Jun 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="360,186 372,192 360,198 348,192"><title>Jul 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="372,181.8 384,187.8 384,198 372,192"/>
+    <polygon class="r3" points="396,181.8 384,187.8 384,198 396,192"/>
+    <polygon class="t3" points="384,175.8 396,181.8 384,187.8 372,181.8"><title>Jul 12, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="252,192 264,198 252,204 240,198"><title>Jun 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="276,192 288,198 276,204 264,198"><title>Jun 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="300,192 312,198 300,204 288,198"><title>Jun 25, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,192 336,198 324,204 312,198"><title>Jul 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="348,192 360,198 348,204 336,198"><title>Jul 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="372,192 384,198 372,204 360,198"><title>Jul 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="396,192 408,198 396,204 384,198"><title>Jul 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="264,198 276,204 264,210 252,204"><title>Jun 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="288,198 300,204 288,210 276,204"><title>Jun 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="312,198 324,204 312,210 300,204"><title>Jul 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="336,198 348,204 336,210 324,204"><title>Jul 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="360,198 372,204 360,210 348,204"><title>Jul 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="384,198 396,204 384,210 372,204"><title>Jul 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="396,197.9 408,203.9 408,210 396,204"/>
+    <polygon class="r1" points="420,197.9 408,203.9 408,210 420,204"/>
+    <polygon class="t1" points="408,191.9 420,197.9 408,203.9 396,197.9"><title>Jul 26, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="276,204 288,210 276,216 264,210"><title>Jun 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="300,204 312,210 300,216 288,210"><title>Jul 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,204 336,210 324,216 312,210"><title>Jul 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="348,204 360,210 348,216 336,210"><title>Jul 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="372,204 384,210 372,216 360,210"><title>Jul 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="384,200.8985916889676 396,206.8985916889676 396,216 384,210"/>
+    <polygon class="r2" points="408,200.8985916889676 396,206.8985916889676 396,216 408,210"/>
+    <polygon class="t2" points="396,194.8985916889676 408,200.8985916889676 396,206.8985916889676 384,200.8985916889676"><title>Jul 27, 2026 — 3 contributions</title></polygon>
+    <polygon class="t0" points="420,204 432,210 420,216 408,210"><title>Aug 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="288,210 300,216 288,222 276,216"><title>Jul 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="312,210 324,216 312,222 300,216"><title>Jul 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="336,210 348,216 336,222 324,216"><title>Jul 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="360,210 372,216 360,222 348,216"><title>Jul 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="372,204.83212129225086 384,210.83212129225086 384,222 372,216"/>
+    <polygon class="r3" points="396,204.83212129225086 384,210.83212129225086 384,222 396,216"/>
+    <polygon class="t3" points="384,198.83212129225086 396,204.83212129225086 384,210.83212129225086 372,204.83212129225086"><title>Jul 28, 2026 — 5 contributions</title></polygon>
+    <polygon class="l2" points="396,206.8985916889676 408,212.8985916889676 408,222 396,216"/>
+    <polygon class="r2" points="420,206.8985916889676 408,212.8985916889676 408,222 420,216"/>
+    <polygon class="t2" points="408,200.8985916889676 420,206.8985916889676 408,212.8985916889676 396,206.8985916889676"><title>Aug 3, 2026 — 3 contributions</title></polygon>
+    <polygon class="l4" points="420,195.21143965068106 432,201.21143965068106 432,222 420,216"/>
+    <polygon class="r4" points="444,195.21143965068106 432,201.21143965068106 432,222 444,216"/>
+    <polygon class="t4" points="432,189.21143965068106 444,195.21143965068106 432,201.21143965068106 420,195.21143965068106"><title>Aug 9, 2026 — 21 contributions</title></polygon>
+    <polygon class="t0" points="300,216 312,222 300,228 288,222"><title>Jul 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,216 336,222 324,228 312,222"><title>Jul 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="336,215.9 348,221.9 348,228 336,222"/>
+    <polygon class="r1" points="360,215.9 348,221.9 348,228 360,222"/>
+    <polygon class="t1" points="348,209.9 360,215.9 348,221.9 336,215.9"><title>Jul 23, 2026 — 1 contribution</title></polygon>
+    <polygon class="l4" points="360,209.95709205458897 372,215.95709205458897 372,228 360,222"/>
+    <polygon class="r4" points="384,209.95709205458897 372,215.95709205458897 372,228 384,222"/>
+    <polygon class="t4" points="372,203.95709205458897 384,209.95709205458897 372,215.95709205458897 360,209.95709205458897"><title>Jul 29, 2026 — 6 contributions</title></polygon>
+    <polygon class="l2" points="384,212.8985916889676 396,218.8985916889676 396,228 384,222"/>
+    <polygon class="r2" points="408,212.8985916889676 396,218.8985916889676 396,228 408,222"/>
+    <polygon class="t2" points="396,206.8985916889676 408,212.8985916889676 396,218.8985916889676 384,212.8985916889676"><title>Aug 4, 2026 — 3 contributions</title></polygon>
+    <polygon class="l2" points="408,212.8985916889676 420,218.8985916889676 420,228 408,222"/>
+    <polygon class="r2" points="432,212.8985916889676 420,218.8985916889676 420,228 432,222"/>
+    <polygon class="t2" points="420,206.8985916889676 432,212.8985916889676 420,218.8985916889676 408,212.8985916889676"><title>Aug 10, 2026 — 3 contributions</title></polygon>
+    <polygon class="l3" points="432,211.8 444,217.8 444,228 432,222"/>
+    <polygon class="r3" points="456,211.8 444,217.8 444,228 456,222"/>
+    <polygon class="t3" points="444,205.8 456,211.8 444,217.8 432,211.8"><title>Aug 16, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="312,222 324,228 312,234 300,228"><title>Jul 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="336,222 348,228 336,234 324,228"><title>Jul 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="348,215.15241962463517 360,221.15241962463517 360,234 348,228"/>
+    <polygon class="r4" points="372,215.15241962463517 360,221.15241962463517 360,234 372,228"/>
+    <polygon class="t4" points="360,209.15241962463517 372,215.15241962463517 360,221.15241962463517 348,215.15241962463517"><title>Jul 30, 2026 — 7 contributions</title></polygon>
+    <polygon class="t0" points="384,222 396,228 384,234 372,228"><title>Aug 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="396,217.8 408,223.8 408,234 396,228"/>
+    <polygon class="r3" points="420,217.8 408,223.8 408,234 420,228"/>
+    <polygon class="t3" points="408,211.8 420,217.8 408,223.8 396,217.8"><title>Aug 11, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="432,222 444,228 432,234 420,228"><title>Aug 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="456,222 468,228 456,234 444,228"><title>Aug 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="324,228 336,234 324,240 312,234"><title>Jul 25, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="336,227.9 348,233.9 348,240 336,234"/>
+    <polygon class="r1" points="360,227.9 348,233.9 348,240 360,234"/>
+    <polygon class="t1" points="348,221.9 360,227.9 348,233.9 336,227.9"><title>Jul 31, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="372,228 384,234 372,240 360,234"><title>Aug 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="384,227.9 396,233.9 396,240 384,234"/>
+    <polygon class="r1" points="408,227.9 396,233.9 396,240 408,234"/>
+    <polygon class="t1" points="396,221.9 408,227.9 396,233.9 384,227.9"><title>Aug 12, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="420,228 432,234 420,240 408,234"><title>Aug 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="444,228 456,234 444,240 432,234"><title>Aug 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,228 480,234 468,240 456,234"><title>Aug 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="324,230.8985916889676 336,236.8985916889676 336,246 324,240"/>
+    <polygon class="r2" points="348,230.8985916889676 336,236.8985916889676 336,246 348,240"/>
+    <polygon class="t2" points="336,224.8985916889676 348,230.8985916889676 336,236.8985916889676 324,230.8985916889676"><title>Aug 1, 2026 — 3 contributions</title></polygon>
+    <polygon class="l2" points="348,230.8985916889676 360,236.8985916889676 360,246 348,240"/>
+    <polygon class="r2" points="372,230.8985916889676 360,236.8985916889676 360,246 372,240"/>
+    <polygon class="t2" points="360,224.8985916889676 372,230.8985916889676 360,236.8985916889676 348,230.8985916889676"><title>Aug 7, 2026 — 3 contributions</title></polygon>
+    <polygon class="l3" points="372,229.8 384,235.8 384,246 372,240"/>
+    <polygon class="r3" points="396,229.8 384,235.8 384,246 396,240"/>
+    <polygon class="t3" points="384,223.8 396,229.8 384,235.8 372,229.8"><title>Aug 13, 2026 — 4 contributions</title></polygon>
+    <polygon class="l1" points="396,233.9 408,239.9 408,246 396,240"/>
+    <polygon class="r1" points="420,233.9 408,239.9 408,246 420,240"/>
+    <polygon class="t1" points="408,227.9 420,233.9 408,239.9 396,233.9"><title>Aug 19, 2026 — 1 contribution</title></polygon>
+    <polygon class="l4" points="420,227.95709205458897 432,233.95709205458897 432,246 420,240"/>
+    <polygon class="r4" points="444,227.95709205458897 432,233.95709205458897 432,246 444,240"/>
+    <polygon class="t4" points="432,221.95709205458897 444,227.95709205458897 432,233.95709205458897 420,227.95709205458897"><title>Aug 25, 2026 — 6 contributions</title></polygon>
+    <polygon class="t0" points="456,234 468,240 456,246 444,240"><title>Aug 31, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="480,234 492,240 480,246 468,240"><title>Sep 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="336,238.20172439427031 348,244.20172439427031 348,252 336,246"/>
+    <polygon class="r1" points="360,238.20172439427031 348,244.20172439427031 348,252 360,246"/>
+    <polygon class="t1" points="348,232.20172439427031 360,238.20172439427031 348,244.20172439427031 336,238.20172439427031"><title>Aug 8, 2026 — 2 contributions</title></polygon>
+    <polygon class="l2" points="360,236.8985916889676 372,242.8985916889676 372,252 360,246"/>
+    <polygon class="r2" points="384,236.8985916889676 372,242.8985916889676 372,252 384,246"/>
+    <polygon class="t2" points="372,230.8985916889676 384,236.8985916889676 372,242.8985916889676 360,236.8985916889676"><title>Aug 14, 2026 — 3 contributions</title></polygon>
+    <polygon class="t0" points="396,240 408,246 396,252 384,246"><title>Aug 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="420,240 432,246 420,252 408,246"><title>Aug 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="444,240 456,246 444,252 432,246"><title>Sep 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,240 480,246 468,252 456,246"><title>Sep 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="480,234.83212129225086 492,240.83212129225086 492,252 480,246"/>
+    <polygon class="r3" points="504,234.83212129225086 492,240.83212129225086 492,252 504,246"/>
+    <polygon class="t3" points="492,228.83212129225086 504,234.83212129225086 492,240.83212129225086 480,234.83212129225086"><title>Sep 13, 2026 — 5 contributions</title></polygon>
+    <polygon class="l3" points="348,240.83212129225086 360,246.83212129225086 360,258 348,252"/>
+    <polygon class="r3" points="372,240.83212129225086 360,246.83212129225086 360,258 372,252"/>
+    <polygon class="t3" points="360,234.83212129225086 372,240.83212129225086 360,246.83212129225086 348,240.83212129225086"><title>Aug 15, 2026 — 5 contributions</title></polygon>
+    <polygon class="t0" points="384,246 396,252 384,258 372,252"><title>Aug 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="408,246 420,252 408,258 396,252"><title>Aug 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="432,246 444,252 432,258 420,252"><title>Sep 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="456,246 468,252 456,258 444,252"><title>Sep 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="468,242.8985916889676 480,248.8985916889676 480,258 468,252"/>
+    <polygon class="r2" points="492,242.8985916889676 480,248.8985916889676 480,258 492,252"/>
+    <polygon class="t2" points="480,236.8985916889676 492,242.8985916889676 480,248.8985916889676 468,242.8985916889676"><title>Sep 14, 2026 — 3 contributions</title></polygon>
+    <polygon class="t0" points="504,246 516,252 504,258 492,252"><title>Sep 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="372,252 384,258 372,264 360,258"><title>Aug 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="396,252 408,258 396,264 384,258"><title>Aug 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="420,252 432,258 420,264 408,258"><title>Sep 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="444,252 456,258 444,264 432,258"><title>Sep 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,252 480,258 468,264 456,258"><title>Sep 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="492,252 504,258 492,264 480,258"><title>Sep 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="516,252 528,258 516,264 504,258"><title>Sep 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="372,253.8 384,259.8 384,270 372,264"/>
+    <polygon class="r3" points="396,253.8 384,259.8 384,270 396,264"/>
+    <polygon class="t3" points="384,247.8 396,253.8 384,259.8 372,253.8"><title>Aug 29, 2026 — 4 contributions</title></polygon>
+    <polygon class="l1" points="396,256.2017243942703 408,262.2017243942703 408,270 396,264"/>
+    <polygon class="r1" points="420,256.2017243942703 408,262.2017243942703 408,270 420,264"/>
+    <polygon class="t1" points="408,250.2017243942703 420,256.2017243942703 408,262.2017243942703 396,256.2017243942703"><title>Sep 4, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="432,258 444,264 432,270 420,264"><title>Sep 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="456,258 468,264 456,270 444,264"><title>Sep 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="480,258 492,264 480,270 468,264"><title>Sep 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="504,258 516,264 504,270 492,264"><title>Sep 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="528,258 540,264 528,270 516,264"><title>Oct 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="384,262.2017243942703 396,268.2017243942703 396,276 384,270"/>
+    <polygon class="r1" points="408,262.2017243942703 396,268.2017243942703 396,276 408,270"/>
+    <polygon class="t1" points="396,256.2017243942703 408,262.2017243942703 396,268.2017243942703 384,262.2017243942703"><title>Sep 5, 2026 — 2 contributions</title></polygon>
+    <polygon class="l1" points="408,263.9 420,269.9 420,276 408,270"/>
+    <polygon class="r1" points="432,263.9 420,269.9 420,276 432,270"/>
+    <polygon class="t1" points="420,257.9 432,263.9 420,269.9 408,263.9"><title>Sep 11, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="444,264 456,270 444,276 432,270"><title>Sep 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,264 480,270 468,276 456,270"><title>Sep 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="480,260.8985916889676 492,266.8985916889676 492,276 480,270"/>
+    <polygon class="r2" points="504,260.8985916889676 492,266.8985916889676 492,276 504,270"/>
+    <polygon class="t2" points="492,254.8985916889676 504,260.8985916889676 492,266.8985916889676 480,260.8985916889676"><title>Sep 29, 2026 — 3 contributions</title></polygon>
+    <polygon class="t0" points="516,264 528,270 516,276 504,270"><title>Oct 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="540,264 552,270 540,276 528,270"><title>Oct 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="408,270 420,276 408,282 396,276"><title>Sep 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="420,269.9 432,275.9 432,282 420,276"/>
+    <polygon class="r1" points="444,269.9 432,275.9 432,282 444,276"/>
+    <polygon class="t1" points="432,263.9 444,269.9 432,275.9 420,269.9"><title>Sep 18, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="456,270 468,276 456,282 444,276"><title>Sep 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="480,270 492,276 480,282 468,276"><title>Sep 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="504,270 516,276 504,282 492,276"><title>Oct 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="528,270 540,276 528,282 516,276"><title>Oct 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="552,270 564,276 552,282 540,276"><title>Oct 18, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="420,276 432,282 420,288 408,282"><title>Sep 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="444,276 456,282 444,288 432,282"><title>Sep 25, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,276 480,282 468,288 456,282"><title>Oct 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="492,276 504,282 492,288 480,282"><title>Oct 7, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="516,276 528,282 516,288 504,282"><title>Oct 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="540,276 552,282 540,288 528,282"><title>Oct 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="564,276 576,282 564,288 552,282"><title>Oct 25, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="432,282 444,288 432,294 420,288"><title>Sep 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="456,282 468,288 456,294 444,288"><title>Oct 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="480,282 492,288 480,294 468,288"><title>Oct 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="504,282 516,288 504,294 492,288"><title>Oct 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="528,282 540,288 528,294 516,288"><title>Oct 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="552,282 564,288 552,294 540,288"><title>Oct 26, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="576,282 588,288 576,294 564,288"><title>Nov 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="444,288 456,294 444,300 432,294"><title>Oct 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,288 480,294 468,300 456,294"><title>Oct 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="492,288 504,294 492,300 480,294"><title>Oct 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="516,288 528,294 516,300 504,294"><title>Oct 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="540,288 552,294 540,300 528,294"><title>Oct 27, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="564,288 576,294 564,300 552,294"><title>Nov 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="588,288 600,294 588,300 576,294"><title>Nov 8, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="456,294 468,300 456,306 444,300"><title>Oct 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="480,294 492,300 480,306 468,300"><title>Oct 16, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="504,294 516,300 504,306 492,300"><title>Oct 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="528,294 540,300 528,306 516,300"><title>Oct 28, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="552,294 564,300 552,306 540,300"><title>Nov 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="576,294 588,300 576,306 564,300"><title>Nov 9, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="600,294 612,300 600,306 588,300"><title>Nov 15, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="468,300 480,306 468,312 456,306"><title>Oct 17, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="492,300 504,306 492,312 480,306"><title>Oct 23, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="516,300 528,306 516,312 504,306"><title>Oct 29, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="540,300 552,306 540,312 528,306"><title>Nov 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="564,300 576,306 564,312 552,306"><title>Nov 10, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="576,295.8 588,301.8 588,312 576,306"/>
+    <polygon class="r3" points="600,295.8 588,301.8 588,312 600,306"/>
+    <polygon class="t3" points="588,289.8 600,295.8 588,301.8 576,295.8"><title>Nov 16, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="612,300 624,306 612,312 600,306"><title>Nov 22, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="480,306 492,312 480,318 468,312"><title>Oct 24, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="504,306 516,312 504,318 492,312"><title>Oct 30, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="528,306 540,312 528,318 516,312"><title>Nov 5, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="552,306 564,312 552,318 540,312"><title>Nov 11, 2026 — 0 contributions</title></polygon>
+    <polygon class="l1" points="564,305.9 576,311.9 576,318 564,312"/>
+    <polygon class="r1" points="588,305.9 576,311.9 576,318 588,312"/>
+    <polygon class="t1" points="576,299.9 588,305.9 576,311.9 564,305.9"><title>Nov 17, 2026 — 1 contribution</title></polygon>
+    <polygon class="l4" points="588,299.957092054589 600,305.957092054589 600,318 588,312"/>
+    <polygon class="r4" points="612,299.957092054589 600,305.957092054589 600,318 612,312"/>
+    <polygon class="t4" points="600,293.957092054589 612,299.957092054589 600,305.957092054589 588,299.957092054589"><title>Nov 23, 2026 — 6 contributions</title></polygon>
+    <polygon class="l1" points="612,305.9 624,311.9 624,318 612,312"/>
+    <polygon class="r1" points="636,305.9 624,311.9 624,318 636,312"/>
+    <polygon class="t1" points="624,299.9 636,305.9 624,311.9 612,305.9"><title>Nov 29, 2026 — 1 contribution</title></polygon>
+    <polygon class="t0" points="492,312 504,318 492,324 480,318"><title>Oct 31, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="516,312 528,318 516,324 504,318"><title>Nov 6, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="540,312 552,318 540,324 528,318"><title>Nov 12, 2026 — 0 contributions</title></polygon>
+    <polygon class="l2" points="552,308.8985916889676 564,314.8985916889676 564,324 552,318"/>
+    <polygon class="r2" points="576,308.8985916889676 564,314.8985916889676 564,324 576,318"/>
+    <polygon class="t2" points="564,302.8985916889676 576,308.8985916889676 564,314.8985916889676 552,308.8985916889676"><title>Nov 18, 2026 — 3 contributions</title></polygon>
+    <polygon class="l4" points="576,300.1207682805496 588,306.1207682805496 588,324 576,318"/>
+    <polygon class="r4" points="600,300.1207682805496 588,306.1207682805496 588,324 600,318"/>
+    <polygon class="t4" points="588,294.1207682805496 600,300.1207682805496 588,306.1207682805496 576,300.1207682805496"><title>Nov 24, 2026 — 15 contributions</title></polygon>
+    <polygon class="l4" points="600,303.03466159330964 612,309.03466159330964 612,324 600,318"/>
+    <polygon class="r4" points="624,303.03466159330964 612,309.03466159330964 612,324 624,318"/>
+    <polygon class="t4" points="612,297.03466159330964 624,303.03466159330964 612,309.03466159330964 600,303.03466159330964"><title>Nov 30, 2026 — 10 contributions</title></polygon>
+    <polygon class="l1" points="492,316.2017243942703 504,322.2017243942703 504,330 492,324"/>
+    <polygon class="r1" points="516,316.2017243942703 504,322.2017243942703 504,330 516,324"/>
+    <polygon class="t1" points="504,310.2017243942703 516,316.2017243942703 504,322.2017243942703 492,316.2017243942703"><title>Nov 7, 2026 — 2 contributions</title></polygon>
+    <polygon class="t0" points="528,318 540,324 528,330 516,324"><title>Nov 13, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="552,318 564,324 552,330 540,324"><title>Nov 19, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="564,308.40183835954286 576,314.40183835954286 576,330 564,324"/>
+    <polygon class="r4" points="588,308.40183835954286 576,314.40183835954286 576,330 588,324"/>
+    <polygon class="t4" points="576,302.40183835954286 588,308.40183835954286 576,314.40183835954286 564,308.40183835954286"><title>Nov 25, 2026 — 11 contributions</title></polygon>
+    <polygon class="t0" points="600,318 612,324 600,330 588,324"><title>Dec 1, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="516,324 528,330 516,336 504,330"><title>Nov 14, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="540,324 552,330 540,336 528,330"><title>Nov 20, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="552,311.6 564,317.6 564,336 552,330"/>
+    <polygon class="r4" points="576,311.6 564,317.6 564,336 576,330"/>
+    <polygon class="t4" points="564,305.6 576,311.6 564,317.6 552,311.6"><title>Nov 26, 2026 — 16 contributions</title></polygon>
+    <polygon class="t0" points="588,324 600,330 588,336 576,330"><title>Dec 2, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="528,330 540,336 528,342 516,336"><title>Nov 21, 2026 — 0 contributions</title></polygon>
+    <polygon class="l4" points="540,320.40183835954286 552,326.40183835954286 552,342 540,336"/>
+    <polygon class="r4" points="564,320.40183835954286 552,326.40183835954286 552,342 564,336"/>
+    <polygon class="t4" points="552,314.40183835954286 564,320.40183835954286 552,326.40183835954286 540,320.40183835954286"><title>Nov 27, 2026 — 11 contributions</title></polygon>
+    <polygon class="t0" points="576,330 588,336 576,342 564,336"><title>Dec 3, 2026 — 0 contributions</title></polygon>
+    <polygon class="l3" points="528,331.8 540,337.8 540,348 528,342"/>
+    <polygon class="r3" points="552,331.8 540,337.8 540,348 552,342"/>
+    <polygon class="t3" points="540,325.8 552,331.8 540,337.8 528,331.8"><title>Nov 28, 2026 — 4 contributions</title></polygon>
+    <polygon class="t0" points="564,336 576,342 564,348 552,342"><title>Dec 4, 2026 — 0 contributions</title></polygon>
+    <polygon class="t0" points="552,342 564,348 552,354 540,348"><title>Dec 5, 2026 — 0 contributions</title></polygon>
+  </g>
+  <g class="fg">
+    <text x="24" y="530" font-size="11" class="mu">325 contributions in the last year</text>
+    <g transform="translate(734,522)"><text x="0" y="9" font-size="9" class="mu">Less</text><g transform="translate(28,0)"><rect class="t0" x="0" y="0" width="10" height="10" rx="2"/><rect class="t1" x="13" y="0" width="10" height="10" rx="2"/><rect class="t2" x="26" y="0" width="10" height="10" rx="2"/><rect class="t3" x="39" y="0" width="10" height="10" rx="2"/><rect class="t4" x="52" y="0" width="10" height="10" rx="2"/></g><text x="68" y="9" font-size="9" class="mu">More</text></g>
+  </g>
+</svg>
