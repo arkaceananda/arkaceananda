@@ -71,6 +71,8 @@ A New Year countdown application with animated fireworks and customisation featu
 
 ![3D Contribution Graph](./profile-3d-contrib/profile-night-view.svg)
 
+![Contribution Ridgeline](./.github/contributors-ridge.svg)
+
 ---
 
 ## Connect
