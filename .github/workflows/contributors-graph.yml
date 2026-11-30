@@ -1,0 +1,32 @@
+name: Contribution graph
+
+on:
+  schedule: [{ cron: "0 2 * * 1" }]
+  workflow_dispatch:
+    inputs:
+      shape:
+        description: Pick a shape
+        type: choice
+        options: [iso, ridge, spiral, ribbon, all]
+        default: iso
+
+permissions:
+  contents: write
+
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # v1 is a moving tag that follows the latest release.
+      - uses: arkaceananda/contributors-graph@v1
+        with:
+          shape: ${{ inputs.shape }}
+
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github
+          git diff --staged --quiet || git commit -m "chore: update contribution graph"
+          git push
