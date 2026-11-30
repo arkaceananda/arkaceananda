@@ -8,7 +8,7 @@ on:
         description: Pick a shape
         type: choice
         options: [iso, ridge, spiral, ribbon, all]
-        default: iso
+        default: all
 
 permissions:
   contents: write
